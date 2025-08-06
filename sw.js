@@ -1,11 +1,11 @@
 const CACHE_NAME = 'pwa-task-list-v1';
 const urlsToCache = [
-    '/',
-    '/index.html',
-    '/style.css',
-    '/manifest.json',
-    '/icons/icon-192x192.png',
-    '/icons/icon-512x512.png'
+    '/Trabalho-mobile/',
+    '/Trabalho-mobile/index.html',
+    '/Trabalho-mobile/style.css',
+    '/Trabalho-mobile/manifest.json',
+    '/Trabalho-mobile/icons/icon-192x192.png',
+    '/Trabalho-mobile/icons/icon-512x512.png'
 ];
 
 self.addEventListener('install', event => {

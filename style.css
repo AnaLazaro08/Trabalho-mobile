@@ -1,7 +1,7 @@
 /* Estilos gerais */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f2f5;
+    background-color: #e1b5db;
     margin: 0;
     padding: 20px;
     color: #333;
@@ -10,8 +10,8 @@ body {
 header {
     text-align: center;
     padding: 15px;
-    background-color: #3498db;
-    color: white;
+    background-color: #b80497;
+    color: #e1b5db;
     border-radius: 8px 8px 0 0;
     margin-bottom: 20px;
 }
@@ -46,7 +46,7 @@ main {
 
 #add-task-btn {
     padding: 10px 15px;
-    background-color: #27ae60;
+    background-color: #ce17a3;
     color: white;
     border: none;
     border-radius: 4px;
@@ -56,7 +56,7 @@ main {
 }
 
 #add-task-btn:hover {
-    background-color: #2ecc71;
+    background-color: #cc2ec9;
 }
 
 /* Estilos para a lista de tarefas */
